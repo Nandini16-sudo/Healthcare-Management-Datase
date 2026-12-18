@@ -177,6 +177,9 @@ The database contains seven tables, with five sample records in each table, maki
 - README.md – Project documentation
 
 ## Author
-Nandini Chennam
-GISMA University of Applied Sciences
-Module: B103E Databases and Big Data
+
+Name: Nandini Chennam
+
+University: GISMA University of Applied Sciences
+
+Module: B103E – Databases and Big Data
